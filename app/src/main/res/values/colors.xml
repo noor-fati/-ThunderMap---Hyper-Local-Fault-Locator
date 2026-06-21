@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- ThunderMap Brand Colors -->
+    <color name="primary">#06B6D4</color>
+    <color name="primary_light">#38BDF8</color>
+    <color name="cyan_400">#22D3EE</color>
+    <color name="sky_500">#0EA5E9</color>
+    <color name="blue_500">#3B82F6</color>
+    <color name="blue_600">#2563EB</color>
+
+    <!-- Light Theme -->
+    <color name="background_light">#F0F9FF</color>
+    <color name="text_primary_light">#0F172A</color>
+    <color name="text_secondary_light">#64748B</color>
+    <color name="gray_200">#E5E7EB</color>
+    <color name="gray_400">#9CA3AF</color>
+
+    <!-- Dark Theme -->
+    <color name="background_dark">#0F172A</color>
+    <color name="surface_dark">#1E293B</color>
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_dark">#94A3B8</color>
+    <color name="border_dark">#FFFFFF1A</color>
+
+    <!-- Location Error Screen -->
+    <color name="location_error_bg">#083344</color>
+    <color name="location_error_nav">#164E63</color>
+    <color name="location_error_surface">#164E63</color>
+
+    <!-- Map Screen -->
+    <color name="map_background">#06181F</color>
+    <color name="map_bottom_sheet">#0E2E38</color>
+</resources>

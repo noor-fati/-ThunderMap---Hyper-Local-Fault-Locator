@@ -1,0 +1,94 @@
+<resources>
+    <string name="app_name">ThunderMap</string>
+    <string name="mapbox_access_token">YOUR_MAPBOX_PUBLIC_TOKEN_HERE</string>
+    <string name="splash_tagline">Grid Fault Reporting</string>
+    <string name="splash_version">v1.0</string>
+
+    <!-- Home Screen -->
+    <string name="profile_photo">Profile photo</string>
+    <string name="hero_image_desc">City power grid</string>
+    <string name="system_normal">SYSTEM NORMAL</string>
+    <string name="home_title_line1">Report electricity</string>
+    <string name="home_title_line2">faults easily</string>
+    <string name="home_subtitle">Help us restore power faster by pinning the location directly on the grid.</string>
+    <string name="report_fault">Report a Fault</string>
+    <string name="view_faults_map">View Faults on Map</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_alerts">Alerts</string>
+    <string name="nav_profile">Profile</string>
+    <string name="qr_scanner">QR Scanner</string>
+
+    <!-- Report Fault Screen -->
+    <string name="back">Back</string>
+    <string name="report_title">Report Electricity Fault</string>
+    <string name="report_subtitle">Help us restore power faster. Your GPS location will be captured automatically.</string>
+    <string name="detected_location">GPS Location (Auto-captured)</string>
+    <string name="detecting_location">Detecting location…</string>
+    <string name="gps">GPS</string>
+    <string name="fault_type">Incident Type</string>
+    <string name="select_fault_type">Select incident type…</string>
+    <string name="description">Additional Details</string>
+    <string name="optional">(Optional)</string>
+    <string name="description_hint">Provide additional fault details (e.g., loud bang heard, specific pole number, affected area)…</string>
+    <string name="submit_report">Submit Report</string>
+    <string name="terms_notice">Your report will be sent to the utility department for action.</string>
+
+    <!-- Fault Types (as per proposal: Transformer Blast, Sparking Wires, General Outage) -->
+    <string-array name="fault_types">
+        <item>Select incident type…</item>
+        <item>Transformer Blast</item>
+        <item>Sparking Wires</item>
+        <item>General Outage</item>
+        <item>Fallen Wires</item>
+        <item>Other</item>
+    </string-array>
+
+    <!-- Success Dialog -->
+    <string name="success_title">Fault Reported!</string>
+    <string name="success_subtitle">Your submission has been received successfully.</string>
+    <string name="reference_id_placeholder">Reference ID: #00000</string>
+    <string name="reference_id_format">Reference ID: #%d</string>
+    <string name="done">Done</string>
+    <string name="view_status">View Status</string>
+
+    <!-- Location Error Screen -->
+    <string name="location_services">Location Services</string>
+    <string name="help">Help</string>
+    <string name="location_error_title">We can\'t find the fault</string>
+    <string name="location_error_subtitle">To report a power outage automatically, we need access to your location.</string>
+    <string name="enable_location">Enable Location</string>
+    <string name="report_manually">Report Manually</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_report">Report</string>
+
+    <!-- Map Screen -->
+    <string name="search_hint">Search location or fault ID…</string>
+    <string name="voice_search">Voice search</string>
+    <string name="filter_all">All Incidents</string>
+    <string name="filter_transformer">Transformer</string>
+    <string name="filter_sparking">Sparking</string>
+    <string name="filter_outage">Outage</string>
+    <string name="filter_downed">Downed Line</string>
+    <string name="my_location">My location</string>
+    <string name="map_layers">Map layers</string>
+    <string name="status_investigating">Investigating</string>
+    <string name="sample_fault_title">Transformer Issue</string>
+    <string name="sample_fault_description">Sparks observed near the pole. Residents reporting flickering lights in the area.</string>
+    <string name="fault_image">Fault image</string>
+    <string name="i_see_this_too">I see this too</string>
+    <string name="view_details">View Details</string>
+
+    <!-- Fault Details Screen -->
+    <string name="fault_details_title">Fault Details</string>
+    <string name="share">Share</string>
+    <string name="reported">Reported</string>
+    <string name="distance">Distance</string>
+    <string name="description_label">Description</string>
+    <string name="status_timeline">Status Timeline</string>
+    <string name="status_reported">Reported</string>
+    <string name="crew_dispatched">Crew dispatched to location</string>
+    <string name="navigate">Navigate</string>
+</resources>

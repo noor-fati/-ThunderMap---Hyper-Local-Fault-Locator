@@ -1,0 +1,32 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ThunderMap" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryContainer">@color/primary_light</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="Theme.ThunderMap" parent="Base.Theme.ThunderMap" />
+
+    <!-- Splash Screen Theme -->
+    <style name="Theme.ThunderMap.Splash" parent="Base.Theme.ThunderMap">
+        <item name="android:windowBackground">@color/background_light</item>
+        <item name="android:statusBarColor">@color/background_light</item>
+        <item name="android:navigationBarColor">@color/background_light</item>
+    </style>
+
+    <!-- Dark Theme for Location Error -->
+    <style name="Theme.ThunderMap.Dark" parent="Base.Theme.ThunderMap">
+        <item name="android:windowBackground">@color/location_error_bg</item>
+        <item name="android:statusBarColor">@color/location_error_bg</item>
+        <item name="android:navigationBarColor">@color/location_error_nav</item>
+    </style>
+
+    <!-- Map Screen Theme -->
+    <style name="Theme.ThunderMap.Map" parent="Base.Theme.ThunderMap">
+        <item name="android:windowBackground">@color/map_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/map_bottom_sheet</item>
+    </style>
+</resources>
